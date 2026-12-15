@@ -1,30 +1,30 @@
 # typed: strict
 # frozen_string_literal: true
 
-# Written by server/scripts/cli-formula.sh in the release of barberry 0.31.0; a release replaces it.
+# Written by server/scripts/cli-formula.sh in the release of barberry 0.32.0; a release replaces it.
 class Barberry < Formula
   desc "Catalog, tasting notes and exports of Barberry Garden, from the command-line"
   homepage "https://barberry.io"
 
   on_macos do
     on_arm do
-      url "https://github.com/barberry-io/homebrew-tap/releases/download/barberry-v0.31.0/barberry-0.31.0-aarch64-apple-darwin.tar.gz"
-      sha256 "87a9b9dd8177bae25974bca931614562699db0d589f1d26acac0c70c10361c9b"
+      url "https://github.com/barberry-io/homebrew-tap/releases/download/barberry-v0.32.0/barberry-0.32.0-aarch64-apple-darwin.tar.gz"
+      sha256 "fd5cc3967e4cf624dfbc6b4c2aee6ba30c1ead9f48857667139eed09d5c5bfe4"
     end
     on_intel do
-      url "https://github.com/barberry-io/homebrew-tap/releases/download/barberry-v0.31.0/barberry-0.31.0-x86_64-apple-darwin.tar.gz"
-      sha256 "3f0cfa228a6d4c09248d61306c7f0b6b32f13f104509a3da80e9b4f345e7c0f6"
+      url "https://github.com/barberry-io/homebrew-tap/releases/download/barberry-v0.32.0/barberry-0.32.0-x86_64-apple-darwin.tar.gz"
+      sha256 "9363c33327ef47771a8cd7ecdfffe5115be16b01edcdffe2dbfb1055b19129a9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/barberry-io/homebrew-tap/releases/download/barberry-v0.31.0/barberry-0.31.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "95a097203a9dc5f93357850b99c09224b000dd84675cc43a8434bb0d7722ed1d"
+      url "https://github.com/barberry-io/homebrew-tap/releases/download/barberry-v0.32.0/barberry-0.32.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "28c9f9982de94bac51f226160c456d2bb67b73e539b9daf8f1b6fc1ff4d5af59"
     end
     on_intel do
-      url "https://github.com/barberry-io/homebrew-tap/releases/download/barberry-v0.31.0/barberry-0.31.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "bb4aa3fb86fe8fbb33b655c1eee13eb9d6c58534f53deeeded795894b0e082e5"
+      url "https://github.com/barberry-io/homebrew-tap/releases/download/barberry-v0.32.0/barberry-0.32.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "3bd44d3823e3e73a6f1722d73caef33c72e514b1ce2e248559698ad50a610903"
     end
   end
 
